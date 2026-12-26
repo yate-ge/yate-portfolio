@@ -3,9 +3,12 @@ layout: default
 ---
 <div class="post">
   <article>
-    <div class="row">
-      <!-- Left column: profile -->
-      <div class="col-md-3 pr-4">
+    <!--
+      Source order: identity, main, extra. On large screens identity and extra share the left column;
+      on small screens everything stacks in one column (see _sass/_layout.scss and _sass/_responsive.scss).
+    -->
+    <div class="about-layout">
+      <div class="about-identity">
         {% if page.profile %}
           <div class="profile text-center" style="margin: 0 auto;">
             {% if page.profile.image %}
@@ -27,11 +30,11 @@ layout: default
           </div>
         {% endif %}
 
-        <p class="text-center mt-2" style="font-weight: 700; font-size: 0.9rem;">
+        <p class="about-role text-center mt-2" style="font-weight: 700; font-size: 0.9rem;">
           Interaction Designer<br>
           HCI Researcher
         </p>
-        <p class="text-center desc mt-1">{{ page.subtitle }}</p>
+        <p class="about-subtitle text-center desc mt-1">{{ page.subtitle }}</p>
 
         <!-- Social -->
         {% if page.social %}
@@ -40,12 +43,53 @@ layout: default
             <div class="contact-note">{{ site.contact_note }}</div>
           </div>
         {% endif %}
+      </div>
 
+      <!-- Name, bio, publications, projects -->
+      <div class="about-main">
+        <div class="name-annotation">
+          <span class="name-main">葛亚特</span>
+          <svg class="name-connector" viewBox="0 0 120 40">
+            <path d="M2,28 Q60,5 112,16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M104,11 L112,16 L104,21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="name-eng">Yate Ge</span>
+        </div>
+        <div class="about-body">
+          <div class="about-bio mb-3">{{ content }}</div>
+
+          <h2 class="marker-highlight mt-5">
+            <a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a>
+          </h2>
+          <div class="publications about-publications">
+            {% bibliography %}
+          </div>
+          <a class="view-all-link" href="{{ '/publications/' | relative_url }}">View all {% bibliography_count %} publications</a>
+
+          {% assign sorted_projects = site.projects | sort: 'importance' %}
+          {% if sorted_projects.size > 0 %}
+            <div class="projects about-projects">
+              <h2 class="mt-6 marker-highlight marker-green" style="margin-top: 4rem !important;">
+                <a href="{{ '/projects/' | relative_url }}" style="color: inherit">projects</a>
+              </h2>
+              <div class="row row-cols-1 mt-3">
+                {% for project in sorted_projects %}
+                  {% include projects_horizontal.liquid plain=true %}
+                {% endfor %}
+              </div>
+              <a class="view-all-link" href="{{ '/projects/' | relative_url }}">View all {{ sorted_projects.size }} projects</a>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+
+      <!-- Academic service, teaching -->
+      <div class="about-extra">
         <!-- Academic Service -->
         <hr class="mt-4 mb-2">
         <div class="sidebar-section text-left">
-          <h6 style="font-weight: 700; font-size: 0.75rem;">Academic Service</h6>
-          <ul class="sidebar-marker-list" style="padding-left: 0; margin-bottom: 0; font-size: 0.75rem; list-style: none;">
+          <h6>Academic Service</h6>
+          <ul class="sidebar-marker-list">
             <li>
               Reviewer, <strong>CHI</strong> (2027 Papers; 2026 Papers
               <svg
@@ -69,8 +113,8 @@ layout: default
         <!-- Teaching -->
         <hr class="mt-2 mb-2">
         <div class="sidebar-section text-left">
-          <h6 style="font-weight: 700; font-size: 0.75rem;">Teaching</h6>
-          <ul class="sidebar-marker-list sidebar-marker-list-purple" style="padding-left: 0; margin-bottom: 0; font-size: 0.75rem; list-style: none;">
+          <h6>Teaching</h6>
+          <ul class="sidebar-marker-list sidebar-marker-list-purple">
             <li>
               2026 <strong>Guest Speaker</strong>, <em>Interaction Design</em> (UG) &amp; <em>HCI Product &amp; System Design</em> (Grad), Tongji —
               "Understanding OpenClaw from an Interaction Design Perspective"
@@ -86,40 +130,6 @@ layout: default
             <li>2018–2022 <strong>TA</strong>, <em>Interaction Design</em> (Grad), Tongji</li>
           </ul>
         </div>
-      </div>
-
-      <!-- Right column: name + bio + selected publications + projects -->
-      <div class="col-md-9 pl-5">
-        <div class="name-annotation">
-          <span class="name-main">葛亚特</span>
-          <svg class="name-connector" viewBox="0 0 120 40">
-            <path d="M2,28 Q60,5 112,16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-            <path d="M104,11 L112,16 L104,21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <span class="name-eng">Yate Ge</span>
-        </div>
-        <div class="about-bio mb-3">{{ content }}</div>
-
-        <h2 class="marker-highlight mt-5">
-          <a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a>
-        </h2>
-        <div class="publications about-publications">
-          {% bibliography %}
-        </div>
-
-        {% assign sorted_projects = site.projects | sort: 'importance' %}
-        {% if sorted_projects.size > 0 %}
-          <div class="projects">
-            <h2 class="mt-6 marker-highlight marker-green" style="margin-top: 4rem !important;">
-              <a href="{{ '/projects/' | relative_url }}" style="color: inherit">projects</a>
-            </h2>
-            <div class="row row-cols-1 mt-3">
-              {% for project in sorted_projects %}
-                {% include projects_horizontal.liquid plain=true %}
-              {% endfor %}
-            </div>
-          </div>
-        {% endif %}
       </div>
     </div>
 

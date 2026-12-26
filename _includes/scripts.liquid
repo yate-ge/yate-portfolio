@@ -356,6 +356,9 @@
   <script src="{{ '/assets/js/tabs.min.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
 
+<!-- Small-screen behaviour: folded sections, back-to-top visibility -->
+<script defer src="{{ '/assets/js/mobile.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
+
 {% if site.back_to_top %}
   <!-- Back to Top -->
   <script src="{{ '/assets/js/vanilla-back-to-top.min.js' | relative_url | bust_file_cache }}"></script>

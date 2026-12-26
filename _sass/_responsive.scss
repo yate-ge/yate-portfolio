@@ -1,0 +1,370 @@
+/*******************************************************************************
+ * Small-screen overrides. Everything here applies below 992px only, so the
+ * two-column desktop layout is never affected.
+ ******************************************************************************/
+
+@media (max-width: 991.98px) {
+  // Homepage: one column. Identity and main are unwrapped so that the name can
+  // sit directly under the photo.
+  .about-layout {
+    display: flex;
+    flex-direction: column;
+
+    .about-identity,
+    .about-main {
+      display: contents;
+    }
+
+    .profile {
+      order: 1;
+      width: 8.5rem;
+    }
+
+    .name-annotation {
+      order: 2;
+      justify-content: center;
+      margin: 1rem 0 0.75rem;
+      // The hand-drawn circle extends 8px past the name; offset it to center the group
+      padding-left: 8px;
+    }
+
+    .about-role,
+    .about-subtitle,
+    .social {
+      order: 3;
+      margin-bottom: 0;
+    }
+
+    .about-body {
+      order: 4;
+      min-width: 0;
+      margin-top: 2rem;
+    }
+
+    .about-extra {
+      order: 5;
+      margin-top: 1rem;
+    }
+  }
+
+  .name-main {
+    font-size: 1.4rem;
+    white-space: nowrap;
+
+    &::before {
+      border-width: 2px;
+    }
+  }
+
+  .name-connector {
+    width: 40px;
+    height: 20px;
+    margin: 0 6px 0 10px;
+    transform: none;
+  }
+
+  .name-eng {
+    font-size: 1.15rem;
+    transform: rotate(-2deg);
+  }
+
+  // Keep the word, its check mark and a following comma on one line
+  .hand-check {
+    white-space: nowrap;
+
+    &::after {
+      display: inline;
+    }
+  }
+
+  .sidebar-section {
+    font-size: 0.875rem;
+
+    h6 {
+      font-size: 1rem;
+    }
+  }
+
+  .sidebar-marker-list li {
+    margin-bottom: 0.5rem;
+
+    &::before {
+      top: 0.55rem;
+    }
+  }
+
+  // Homepage shows a short list; the full lists have their own pages.
+  .about-publications ol.bibliography > li:not(:has(> .selected-paper)),
+  .about-projects > .row > div:nth-child(n + 6) {
+    display: none;
+  }
+
+  .view-all-link {
+    display: block;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--global-text-color);
+    border-radius: 0.25rem;
+    color: var(--global-text-color);
+    font-size: 0.875rem;
+    text-align: center;
+  }
+
+  // Folded sections (toggled in assets/js/mobile.js)
+  .bio-gap {
+    display: none;
+  }
+
+  .mobile-fold-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--global-text-color);
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    &::after {
+      content: "";
+      width: 0.45rem;
+      height: 0.45rem;
+      border: solid currentColor;
+      border-width: 0 1.5px 1.5px 0;
+      transform: translateY(-2px) rotate(45deg);
+    }
+
+    &[aria-expanded="true"]::after {
+      transform: translateY(2px) rotate(225deg);
+    }
+  }
+
+  .mobile-fold:not(.is-open) {
+    display: none;
+  }
+
+  // Publications
+  .publications ol.bibliography li {
+    padding-right: 0;
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+      margin-bottom: 0;
+
+      a.btn {
+        display: inline-flex;
+        align-items: center;
+        min-height: 36px;
+        margin: 0;
+        font-size: 0.75rem;
+      }
+    }
+  }
+
+  // Projects
+  .projects {
+    .project-inline {
+      margin-right: 0;
+    }
+
+    .card-tag {
+      font-size: 0.75rem;
+    }
+
+    h2.category {
+      color: var(--global-text-color);
+      text-align: left;
+    }
+  }
+
+  // Project pages: key facts before the long description
+  .project-hero-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .project-note {
+      order: 1;
+      margin: 0 0 0.75rem;
+    }
+
+    .project-meta {
+      order: 2;
+    }
+
+    .project-description,
+    .mobile-fold-toggle {
+      order: 3;
+    }
+
+    .project-title + .project-description {
+      margin-top: 0.75rem;
+    }
+  }
+
+  :root #back-to-top {
+    right: 16px;
+    bottom: 16px;
+    width: 36px;
+    height: 36px;
+  }
+
+  :root .scrolling-down #back-to-top {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+// Without JavaScript nothing can be unfolded, so keep the text visible.
+@media (max-width: 991.98px) and (scripting: none) {
+  .mobile-fold-toggle {
+    display: none;
+  }
+
+  .mobile-fold:not(.is-open) {
+    display: block;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  // The two-column grid leaves thumbnails about 45px wide here.
+  .publications ol.bibliography li > .row {
+    > .abbr {
+      flex: 0 0 28%;
+      max-width: 28%;
+    }
+
+    > .col-sm-10 {
+      flex: 0 0 72%;
+      max-width: 72%;
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .project-hero-info {
+    margin-top: 1.25rem;
+  }
+
+  // Compact project rows: thumbnail left, text right
+  .projects .project-inline {
+    .project-inline-layout {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .project-inline-media {
+      flex: 0 0 34%;
+      max-width: 34%;
+    }
+
+    .project-inline-body {
+      padding: 0;
+    }
+
+    .project-inline-title {
+      font-size: 1.05rem;
+    }
+
+    .card-date {
+      margin-bottom: 0.25rem;
+      font-size: 0.75rem;
+    }
+
+    .project-inline-text {
+      margin-bottom: 0;
+      font-size: 0.85rem;
+      -webkit-line-clamp: 2;
+    }
+
+    .card-tags {
+      display: none;
+    }
+  }
+
+  .about-projects > .row > div {
+    margin-bottom: 1rem !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .container[role="main"] {
+    margin-top: 1.5rem !important;
+  }
+
+  // Stacked thumbnail and text share the full content width
+  .publications ol.bibliography li > .row {
+    margin-left: 0;
+
+    > div {
+      flex: 0 0 100%;
+      padding-right: 0;
+      padding-left: 0;
+    }
+  }
+
+  // Three links fit in one row, so the menu is always visible.
+  .navbar.navbar-light {
+    .navbar-collapse {
+      display: flex;
+      flex: 1 1 auto;
+      width: auto;
+    }
+
+    .navbar-nav {
+      flex-direction: row;
+    }
+
+    .nav-link {
+      padding: 0.6rem 0;
+      font-size: 0.9rem;
+    }
+
+    // The site name already links home on every other page.
+    .nav-item-home {
+      display: none;
+    }
+  }
+
+  // Projects page: compact cards
+  .projects .col {
+    padding: 0 0 1rem;
+
+    > a > .card {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      padding: 0.75rem;
+
+      > figure {
+        flex: 0 0 34%;
+        margin: 0;
+      }
+
+      .card-body {
+        min-width: 0;
+        padding: 0 0 0 0.75rem;
+      }
+
+      .card-title {
+        margin-bottom: 0.25rem;
+        font-weight: 700;
+      }
+
+      .card-date {
+        margin-bottom: 0.25rem;
+      }
+
+      .card-text {
+        margin-bottom: 0;
+        font-size: 0.85rem;
+        -webkit-line-clamp: 2;
+      }
+    }
+  }
+}

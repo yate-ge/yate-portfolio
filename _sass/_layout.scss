@@ -40,6 +40,49 @@ body.sticky-bottom-footer {
   }
 }
 
+// Homepage: identity and extra share the left column, main fills the right one.
+// Below 992px the sections stack instead, see _responsive.scss.
+@media (min-width: 992px) {
+  .about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+    grid-template-rows: auto 1fr;
+    margin: 0 -15px;
+  }
+
+  .about-identity,
+  .about-extra {
+    grid-column: 1;
+    padding: 0 1.5rem 0 15px;
+  }
+
+  .about-main {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    padding: 0 15px 0 3rem;
+  }
+
+  .view-all-link,
+  .mobile-fold-toggle {
+    display: none;
+  }
+}
+
+.sidebar-section {
+  font-size: 0.75rem;
+
+  h6 {
+    font-size: inherit;
+    font-weight: 700;
+  }
+
+  ul {
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+  }
+}
+
 // Content layout uses Bootstrap's grid system with responsive columns
 // Main content flows naturally through container-mt-5 and Bootstrap grid classes
 // See _layouts/default.liquid and _includes/projects.liquid for examples

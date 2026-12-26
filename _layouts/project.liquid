@@ -26,13 +26,14 @@ layout: default
           </div>
         </div>
       {% endif %}
-      <div class="{% if page.hero_stacked %}col-12{% elsif page.img %}col-md-7{% else %}col-md-12{% endif %}">
+      <div class="{% if page.hero_stacked %}col-12{% elsif page.img %}col-md-7{% else %}col-md-12{% endif %} project-hero-info">
         <h1 class="project-title">{{ page.title }}</h1>
         {% if page.description %}
           <p class="project-description">{{ page.description }}</p>
         {% endif %}
         {% if page.description_zh %}
-          <p class="project-description">{{ page.description_zh }}</p>
+          <button class="mobile-fold-toggle" type="button" aria-expanded="false" aria-controls="project-description-zh">中文简介</button>
+          <p class="project-description mobile-fold" id="project-description-zh">{{ page.description_zh }}</p>
         {% endif %}
         {% if page.team %}
           <div class="project-meta"><strong>Team:</strong> {{ page.team }}</div>
