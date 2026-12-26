@@ -34,12 +34,7 @@ ninja.data = [{
             window.location.href = "/blog/2026/hello-world/";
           
         },
-      },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "news-website-is-live-welcome-to-my-personal-academic-site",
+      },{id: "news-website-is-live-welcome-to-my-personal-academic-site",
           title: 'Website is live! Welcome to my personal academic site.',
           description: "",
           section: "News",},{id: "projects-aoi-planet",
@@ -112,16 +107,6 @@ ninja.data = [{
           description: "Opening performance of the 2025 World Design Cities Conference, fusing interactive lighting, embodied intelligence, and new media visuals. The show illustrates a progression from human creativity through machine assistance to algorithm generation and embodied perception. As a member of the robot performance development and execution team, I was responsible for robot motion choreography and development.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/zhiqixinsheng/";
-            },},{id: "teachings-data-science-fundamentals",
-          title: 'Data Science Fundamentals',
-          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/teachings/data-science-fundamentals/";
-            },},{id: "teachings-introduction-to-machine-learning",
-          title: 'Introduction to Machine Learning',
-          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
-          section: "Teachings",handler: () => {
-              window.location.href = "/teachings/introduction-to-machine-learning/";
             },},{
         id: 'social-scholar',
         title: 'Google Scholar',
