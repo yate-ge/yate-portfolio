@@ -15,9 +15,17 @@ tags: [human-robot interaction, human-agent interaction, LLM, generative UI, met
 ---
 
 <div class="text-center mb-4">
-<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
-<iframe src="https://www.youtube.com/embed/N9BNgYHpFXk" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" allowfullscreen class="rounded z-depth-1"></iframe>
-</div>
+  <video
+    controls
+    playsinline
+    preload="metadata"
+    poster="{{ '/assets/img/genfaceui_teaser.webp' | relative_url }}"
+    class="img-fluid rounded z-depth-1"
+    style="width: 100%; background: #000;"
+  >
+    <source src="https://media.yate.fun/videos/genfaceui.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+  </video>
 </div>
 
 ## GPFEI Framework
