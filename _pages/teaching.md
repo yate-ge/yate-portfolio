@@ -2,6 +2,7 @@
 layout: page
 permalink: /teaching/
 title: teaching
+published: false # template sample; remove this line to publish
 description: Course materials, schedules, and resources for classes taught.
 nav: false
 nav_order: 6

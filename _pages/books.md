@@ -1,6 +1,7 @@
 ---
 layout: book-shelf
 title: bookshelf
+published: false # template sample; remove this line to publish
 permalink: /books/
 nav: false
 collection: books

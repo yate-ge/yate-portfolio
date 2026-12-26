@@ -2,6 +2,7 @@
 layout: profiles
 permalink: /people/
 title: people
+published: false # template sample; remove this line to publish
 description: members of the lab or group
 nav: false
 nav_order: 7
