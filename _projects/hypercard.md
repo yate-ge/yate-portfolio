@@ -32,24 +32,24 @@ tags: [AR, visual programming]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/hypercard_page_1.webp" title="Discover & Insight / Concept" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/hypercard_page_1.webp" title="Discover & Insight / Concept" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/hypercard_page_2.webp" title="How to Use / Authoring System / Card Types" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/hypercard_page_2.webp" title="How to Use / Authoring System / Card Types" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/hypercard_page_3.webp" title="UX & UI / Mobile App Features" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/hypercard_page_3.webp" title="UX & UI / Mobile App Features" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/hypercard_page_4.webp" title="Prototypes" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/hypercard_page_4.webp" title="Prototypes" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>

@@ -6,7 +6,7 @@
 
 @font-face {
   font-family: "Maple Mono";
-  src: url("../fonts/MapleMono-NF-CN-Light.ttf") format("truetype");
+  src: url("../fonts/MapleMono-Light.woff2") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
@@ -14,7 +14,7 @@
 
 @font-face {
   font-family: "Maple Mono";
-  src: url("../fonts/MapleMono-NF-CN-Regular.ttf") format("truetype");
+  src: url("../fonts/MapleMono-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -22,7 +22,7 @@
 
 @font-face {
   font-family: "Maple Mono";
-  src: url("../fonts/MapleMono-NF-CN-Bold.ttf") format("truetype");
+  src: url("../fonts/MapleMono-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -30,7 +30,7 @@
 
 @font-face {
   font-family: "Maple Mono";
-  src: url("../fonts/MapleMono-NF-CN-Italic.ttf") format("truetype");
+  src: url("../fonts/MapleMono-Italic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
@@ -38,7 +38,7 @@
 
 html,
 body {
-  font-family: "Maple Mono", monospace;
+  font-family: "Maple Mono", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", monospace;
 }
 
 .marker-highlight {

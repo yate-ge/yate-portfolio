@@ -28,7 +28,7 @@ GPFEI structures the design space around three core elements: **rule-bounded gen
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/genfaceui_framework.webp" title="GPFEI Framework" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/genfaceui_framework.webp" title="GPFEI Framework" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">Overview of the GPFEI framework.</div>
@@ -41,14 +41,14 @@ The system combines a design canvas, semantic element management, rule authoring
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/genfaceui_architecture.webp" title="GenFaceUI Architecture" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/genfaceui_architecture.webp" title="GenFaceUI Architecture" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">GenFaceUI architecture.</div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/genfaceui_overview.webp" title="GenFaceUI Interface" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/genfaceui_overview.webp" title="GenFaceUI Interface" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">GenFaceUI interface.</div>
@@ -61,7 +61,7 @@ The study showed that designers perceived clear gains in **controllability** and
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/genfaceui_tasks.webp" title="Designer Study Tasks" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/genfaceui_tasks.webp" title="Designer Study Tasks" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">Three design tasks used in the study.</div>

@@ -30,12 +30,16 @@ tags: [robotics art]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/zhiqixinsheng_live.gif" title="演出现场" class="img-fluid rounded z-depth-1" %}
+    <figure>
+      <video autoplay loop muted playsinline preload="metadata" class="img-fluid rounded z-depth-1" style="width: 100%;" title="演出现场">
+        <source src="{{ '/assets/video/zhiqixinsheng_live.mp4' | relative_url }}" type="video/mp4">
+      </video>
+    </figure>
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/zhiqixinsheng_choreography.webp" title="动作编排" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/zhiqixinsheng_choreography.webp" title="动作编排" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>

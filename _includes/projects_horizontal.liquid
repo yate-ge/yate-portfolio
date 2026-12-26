@@ -30,7 +30,7 @@
       <div class="{{ project_row_class }}">
         {% if project.img %}
           <div class="{{ project_image_col_class }}">
-            {% include figure.liquid loading="eager" path=project.img sizes="(min-width: 768px) 156px, 50vw" alt="project thumbnail" class=project_image_class %}
+            {% include figure.liquid path=project.img sizes="(min-width: 768px) 240px, 95vw" alt="project thumbnail" class=project_image_class %}
           </div>
         {% endif %}
         <div class="{% if project.img %}{{ project_text_col_class }}{% else %}{% if include.plain %}project-inline-copy{% else %}col-md-12{% endif %}{% endif %}">

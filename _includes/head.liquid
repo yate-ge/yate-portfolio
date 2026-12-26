@@ -30,6 +30,13 @@
 {% endif %}
 
 <!-- Fonts & Icons -->
+<link
+  rel="preload"
+  href="{{ '/assets/fonts/MapleMono-Regular.woff2' | relative_url }}"
+  as="font"
+  type="font/woff2"
+  crossorigin
+>
 <link defer rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url | bust_file_cache }}">
 <link defer rel="stylesheet" href="{{ '/assets/css/scholar-icons.css' | relative_url | bust_file_cache }}">
 <link

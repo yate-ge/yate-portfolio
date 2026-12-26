@@ -36,7 +36,7 @@ In service robotics, verbal communication allows non-expert users to naturally e
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/gencomui_teaser.webp" title="GenComUI Overview" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/gencomui_teaser.webp" title="GenComUI Overview" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">Overview of GenComUI: generative visual aids support verbal task communication between humans and robots.</div>
@@ -47,7 +47,7 @@ To inform the design of GenComUI, we conducted an observational study examining 
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/gencomui_formative.webp" title="Formative Study" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/gencomui_formative.webp" title="Formative Study" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">Formative study: observing how humans use visual tools to support verbal spatial task communication.</div>
@@ -63,14 +63,14 @@ Based on the design considerations, we developed **GenComUI**, an LLM-based robo
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/gencomui_architecture.webp" title="GenComUI Architecture" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/gencomui_architecture.webp" title="GenComUI Architecture" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">GenComUI system architecture: (A) Voice Interaction, (B) User Intention Understanding, (C) Generative Visual Aids, (D) Task Program Synthesis and Deployment.</div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/gencomui_interface.webp" title="GenComUI Communication Process" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/gencomui_interface.webp" title="GenComUI Communication Process" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">The communication process in GenComUI: (A) multi-turn task specification with progressive visual feedback, (B) visual confirmation of complete task flow, (C) task testing and deployment.</div>
@@ -83,7 +83,7 @@ The results showed that generative visual aids **enhanced communication quality*
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/gencomui_baseline.webp" title="User Study Setup" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/gencomui_baseline.webp" title="User Study Setup" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">Experimental setup: (Left) paper floor plan for baseline condition, (Right) comparison between baseline system and GenComUI.</div>

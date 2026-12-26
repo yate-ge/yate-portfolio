@@ -30,7 +30,7 @@ The visualization maps the working knowledge graph onto a spatial layout, encodi
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/kg_preview.webp" title="工作知识图谱可视化初步设计" class="img-fluid rounded z-depth-1" zoomable=true %}
+    {% include figure.liquid path="assets/img/kg_preview.webp" title="工作知识图谱可视化初步设计" class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
 <div class="caption">Working knowledge graph visualization: concentric rings (a.1–a.3) organize task-relevant concepts by topological distance; node colors encode entity types (people, objects, spaces); edge colors distinguish knowledge sources and relationship types; the spatial floor plan (e) provides environmental context.</div>

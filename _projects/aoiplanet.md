@@ -30,36 +30,36 @@ tags: [motion-sensing game, Arduino]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/aoiplanet_page_2.webp" title="Problem & Insight" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/aoiplanet_page_2.webp" title="Problem & Insight" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/aoiplanet_page_3.webp" title="Persona" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/aoiplanet_page_3.webp" title="Persona" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/aoiplanet_page_4.webp" title="Game Concept" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/aoiplanet_page_4.webp" title="Game Concept" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/aoiplanet_page_5.webp" title="Wireframe" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/aoiplanet_page_5.webp" title="Wireframe" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/aoiplanet_page_6.webp" title="Game UI" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/aoiplanet_page_6.webp" title="Game UI" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/aoiplanet_page_7.webp" title="Wearable Device" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/aoiplanet_page_7.webp" title="Wearable Device" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>

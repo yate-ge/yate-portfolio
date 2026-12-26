@@ -434,6 +434,9 @@ ul.task-list input[type="checkbox"] {
       svg {
         width: 1rem;
         height: 1rem;
+        color: var(--global-text-color);
+        fill: currentColor;
+        transition: all 0.2s ease-in-out;
 
         image {
           width: 1rem;
@@ -451,6 +454,7 @@ ul.task-list input[type="checkbox"] {
         border-color: var(--global-theme-color);
         background-color: var(--global-theme-color);
 
+        svg,
         i::before {
           color: var(--global-hover-text-color);
         }

@@ -26,7 +26,7 @@ tags: [VR, game, Unity]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/publication_preview/cyberring.webp" title="XR@CDI Event Poster" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/publication_preview/cyberring.webp" title="XR@CDI Event Poster" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -35,7 +35,7 @@ tags: [VR, game, Unity]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/cyberring_dev.webp" title="Development" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/cyberring_dev.webp" title="Development" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -44,7 +44,7 @@ tags: [VR, game, Unity]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/cyberring_scene1.webp" title="Player Experience" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/cyberring_scene1.webp" title="Player Experience" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -53,7 +53,7 @@ tags: [VR, game, Unity]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/cyberring_scene2.webp" title="Gameplay Screen" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/cyberring_scene2.webp" title="Gameplay Screen" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -62,7 +62,7 @@ tags: [VR, game, Unity]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/cyberring_scene3.webp" title="Maker Faire" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/cyberring_scene3.webp" title="Maker Faire" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">

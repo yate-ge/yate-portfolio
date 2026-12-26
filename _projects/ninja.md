@@ -26,36 +26,36 @@ tags: [interaction design, iOS development]
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/ninja_page2.webp" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/ninja_page2.webp" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/ninja_page3.webp" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/ninja_page3.webp" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/ninja_page4.webp" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/ninja_page4.webp" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/ninja_page5.webp" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/ninja_page5.webp" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/ninja_page6.webp" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/ninja_page6.webp" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/ninja_page7.webp" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/ninja_page7.webp" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>

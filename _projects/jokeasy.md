@@ -42,7 +42,7 @@ The system is built around three interrelated design considerations: **(DC1)** a
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/jokeasy_interface.webp" title="Jokeasy Main Interface" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/jokeasy_interface.webp" title="Jokeasy Main Interface" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -57,10 +57,10 @@ In the **Inspiration Validation and Collaborative Refinement** phase, the writer
 
 <div class="row mt-3">
   <div class="col-sm-6 mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/jokeasy_inspiration.webp" title="Inspiration Modification" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/jokeasy_inspiration.webp" title="Inspiration Modification" class="img-fluid rounded" zoomable=true %}
   </div>
   <div class="col-sm-6 mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/jokeasy_jokemap.webp" title="Joke Maps Modification" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/jokeasy_jokemap.webp" title="Joke Maps Modification" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -73,7 +73,7 @@ The front-end of Jokeasy is developed as a Figma widget plugin; the back-end is 
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/jokeasy_pipeline.webp" title="LLM Pipeline" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/jokeasy_pipeline.webp" title="LLM Pipeline" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -88,7 +88,7 @@ Most participants (13/18) favoured Jokeasy over the baseline. They described its
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/jokeasy_study.webp" title="User Study" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/jokeasy_study.webp" title="User Study" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -97,7 +97,7 @@ Most participants (13/18) favoured Jokeasy over the baseline. They described its
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/jokeasy_baseline.webp" title="Baseline System" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/jokeasy_baseline.webp" title="Baseline System" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -106,7 +106,7 @@ Most participants (13/18) favoured Jokeasy over the baseline. They described its
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/jokeasy_usecase.webp" title="Use Case Comparison" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/jokeasy_usecase.webp" title="Use Case Comparison" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">

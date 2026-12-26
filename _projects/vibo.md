@@ -43,7 +43,7 @@ Service robot interaction design lacks mature design methods and tools. Existing
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_framework.webp" title="The platform Platform Framework" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_framework.webp" title="The platform Platform Framework" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -58,7 +58,7 @@ The platform supports modular robot prototype building: robot morphology is deco
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_woz.webp" title="Wizard of Oz Configuration" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_woz.webp" title="Wizard of Oz Configuration" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -67,7 +67,7 @@ The platform supports modular robot prototype building: robot morphology is deco
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_roleplay.webp" title="Robot Behavior Simulation" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_roleplay.webp" title="Robot Behavior Simulation" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -82,7 +82,7 @@ Designers drag components onto a canvas, assemble behavior blocks, connect them 
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_components.webp" title="Behavior Components" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_components.webp" title="Behavior Components" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -91,7 +91,7 @@ Designers drag components onto a canvas, assemble behavior blocks, connect them 
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_composer.webp" title="Interaction Composer" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_composer.webp" title="Interaction Composer" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -104,7 +104,7 @@ The platform is built on Unity, with the host application managing assets (3D en
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_host_unity.webp" title="Host Application" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_host_unity.webp" title="Host Application" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -113,7 +113,7 @@ The platform is built on Unity, with the host application managing assets (3D en
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_scenarios.webp" title="Virtual Scenarios" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_scenarios.webp" title="Virtual Scenarios" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
@@ -122,7 +122,7 @@ The platform is built on Unity, with the host application managing assets (3D en
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/vibo_exhibition.webp" title="Thesis Exhibition" class="img-fluid rounded" zoomable=true %}
+    {% include figure.liquid path="assets/img/vibo_exhibition.webp" title="Thesis Exhibition" class="img-fluid rounded" zoomable=true %}
   </div>
 </div>
 <div class="caption">
