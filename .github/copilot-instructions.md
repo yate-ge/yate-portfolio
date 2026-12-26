@@ -134,7 +134,7 @@ When making changes:
   - Runs prettier on all files
   - **Fails PRs if code is not properly formatted**
   - Generates HTML diff artifact on failure
-  - Must install prettier locally to avoid failures: `npm install prettier @shopify/prettier-plugin-liquid`
+  - Must install prettier locally to avoid failures: `npm ci` (same versions as CI)
 - **broken-links.yml, broken-links-site.yml** – Link validation
 - **axe.yml** – Accessibility testing
 - **codeql.yml** – Security scanning
@@ -148,7 +148,7 @@ When making changes:
 1. **Prettier formatting (mandatory):**
 
 ```bash
-npm install --save-dev prettier @shopify/prettier-plugin-liquid
+npm ci
 npx prettier . --write
 ```
 

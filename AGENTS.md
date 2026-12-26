@@ -95,7 +95,7 @@ docker compose down
 Install the formatter if needed:
 
 ```bash
-npm install --save-dev prettier @shopify/prettier-plugin-liquid
+npm ci
 ```
 
 Then format the repository:
